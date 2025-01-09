@@ -1,1 +1,5 @@
-Welcome to the Popradi-Gabriella-Mozaweb-Versenykezelo wiki!
+# Used Tools and Technologies
+* GitHub
+* PHP 8.4.2
+* Composer 2.8.4
+* Laravel
