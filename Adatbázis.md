@@ -1,0 +1,4 @@
+Táblaterv
+
+E-K diagram
+
