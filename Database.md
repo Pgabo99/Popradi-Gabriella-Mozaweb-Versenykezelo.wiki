@@ -13,3 +13,4 @@
 ![competitors](https://github.com/user-attachments/assets/9f953061-4430-446b-ae9b-0ac192fa1f1d)
 
 # Entity-relationship model
+![versenykezelo drawio](https://github.com/user-attachments/assets/c3dff1a0-bfbd-491a-8065-3227cc1bc11e)
