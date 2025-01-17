@@ -1,7 +1,7 @@
 # Table plan
 
 ## Users table
-![image](https://github.com/user-attachments/assets/5cb8147a-facf-4a5a-9b2f-a672254d43b2)
+![user](https://github.com/user-attachments/assets/2ceaeefc-1c5d-4433-a068-f730995632b1)
 
 ## Competitions table
 ![competition](https://github.com/user-attachments/assets/9dca25b5-0dd0-4cf7-83c8-84437448961b)
